@@ -9,6 +9,12 @@ const noms = [
 // Ajoutez ici les informations vérifiées, village par village
 const infos = {
   // balamba: { population: 0, chef: "", histoire: "", photo: "/villages/balamba.jpg" },
+  diaka: {
+  rubriques: {
+    education: { nom: "École primaire de Diaka", image: "", creation: "À compléter", texte: "", formations: [], personnel: [] },
+    sante: { nom: "Centre de santé de Diaka", image: "", creation: "À compléter", texte: "", contact: "", formations: [], personnel: [] },
+  },
+},
 };
 
 const slugifier = (n) => n.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();

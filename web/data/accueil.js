@@ -1,8 +1,8 @@
 // Remplacer null dès que l’information est confirmée par la mairie
 export const photos = [
-  { image: null, titre: "Photo à ajouter 1" }, // ex. "/actualites/photo1.jpg"
-  { image: null, titre: "Photo à ajouter 2" },
-  { image: null, titre: "Photo à ajouter 3" },
+  {  image: "/actualites/ime.jpeg", titre: "Reunion de l'année" }, // ex. "/actualites/photo1.jpg"
+  {  image: "/actualites/ime.jpeg", titre: "Reunion de l'année" },
+  {  image: "/actualites/ime.jpeg", titre: "Reunion de l'année" },
 ];
 export const contacts = { telephone: null, email: null, facebook: null };
 export const liens = [

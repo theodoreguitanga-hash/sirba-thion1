@@ -1,6 +1,6 @@
 import Media from "@/components/Media";
 import AccueilSuite from "@/components/AccueilSuite";
-import { photos, contacts, liens } from "@/data/accueil";
+import { photos, contacts, liens, reunion } from "@/data/accueil";
 
 function Defile({ children, lent }) {
   return (
