@@ -1,5 +1,6 @@
-import PageBientot from "@/components/PageBientot";
+import PageCommune from "@/components/PageCommune";
+import { maire } from "@/data/commune";
 
 export default function Page() {
-  return <PageBientot titre="Mot du maire" />;
+  return <PageCommune titre="Mot du maire" contenu={maire} />;
 }

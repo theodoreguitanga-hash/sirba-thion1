@@ -1,5 +1,6 @@
-import PageBientot from "@/components/PageBientot";
+import PageCommune from "@/components/PageCommune";
+import { galerie } from "@/data/commune";
 
 export default function Page() {
-  return <PageBientot titre="Galerie photo/vidéo" />;
+  return <PageCommune titre="Galerie photo et vidéo" contenu={galerie} />;
 }

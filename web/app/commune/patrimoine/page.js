@@ -1,5 +1,6 @@
-import PageBientot from "@/components/PageBientot";
+import PageCommune from "@/components/PageCommune";
+import { patrimoine } from "@/data/commune";
 
 export default function Page() {
-  return <PageBientot titre="Patrimoine culturel" />;
+  return <PageCommune titre="Patrimoine culturel" contenu={patrimoine} />;
 }
