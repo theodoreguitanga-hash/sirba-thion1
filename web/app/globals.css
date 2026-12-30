@@ -1,1 +1,11 @@
 @import "tailwindcss";
+
+.defile { animation: defile 15s linear infinite; }
+.defile.lent { animation-duration: 40s; }
+@keyframes defile { to { transform: translateX(-50%); } }
+.bande:hover .defile, main:has(#pause:checked) .defile { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .defile { animation: none; }
+  .bande { overflow-x: auto; }
+  .copie { display: none; }
+}

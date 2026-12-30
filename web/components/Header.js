@@ -1,7 +1,9 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
+import Recherche from "./Recherche";
 import { ChevronDown, Menu, Search } from "lucide-react";
+
 
 const menu = [
   { nom: "Accueil", lien: "/" },
@@ -53,10 +55,7 @@ export default function Header() {
             <span className="text-gray-600">Commune de Thion</span>
           </span>
         </Link>
-        <label className="flex items-center gap-2 rounded-lg bg-gray-100 px-3 py-2">
-          <Search size={18} />
-          <input type="search" placeholder="Rechercher..." aria-label="Rechercher" className="bg-transparent" />
-        </label>
+        <Recherche />
       </div>
 
       <nav className="bg-[#d9aa27] px-2 text-black">
