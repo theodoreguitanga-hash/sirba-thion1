@@ -4,3 +4,4 @@ export const articles = [
   { id: 3, categorie: "Éducation", date: "22 décembre 2026", titre: "Exemple : des tables-bancs pour une école", resume: "Qui a donné, combien et pour quels élèves.", image: "" },
   { id: 4, categorie: "Agriculture", date: "18 décembre 2026", titre: "Exemple : la saison du maraîchage", resume: "Cultures, surfaces et besoins des producteurs.", image: "" },
 ];
+export { articles as actualites };

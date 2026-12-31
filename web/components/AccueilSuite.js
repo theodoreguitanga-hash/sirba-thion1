@@ -32,11 +32,12 @@ export default function AccueilSuite() {
         <h2 className={titre}>Projets phares</h2>
         {projets.length === 0 && <p>Informations bientôt disponibles.</p>}
         <div className="grid gap-4 md:grid-cols-3">
-            {projets.slice(0, 3).map((p) => (
-                <article key={p.nom} className="rounded-xl border p-3">
+            {projets.slice(0, 3).map((x, i) => ({ ...x, nom: x.nom ?? x.titre, cle: i })).map((p) => (
+                <article key={p.cle} className="rounded-xl border p-3">
                      <Media src={p.media} titre={p.nom} className="h-40 w-full rounded-lg" />
                      <h3 className="mt-2 font-bold">{p.nom}</h3>
-                     <p>{p.secteur}, {p.localisation}</p>
+                     <p>{p.village} : {p.statut}</p>
+                     <p>{p.texte}</p>
                      <progress max="100" value={p.avancement} className="w-full accent-[#1b5e3b]" />
                      <p>{p.avancement} % réalisé</p>
                 </article>

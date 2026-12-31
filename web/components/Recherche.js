@@ -33,7 +33,7 @@ const index = [
   ...services.map((s) => [s.nom, `/services/${s.categorie}`]),
   ...actualites.map((a) => [a.titre, "/actualites"]),
   ...documents.map((d) => [d.titre, "/documents"]),
-  ...projets.map((p) => [p.nom, "/projets"]),
+  ...projets.map((p) => [p.nom ?? p.titre ?? "Projet", "/projets"]),
 ];
 
 const simple = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
